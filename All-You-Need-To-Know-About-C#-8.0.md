@@ -25,7 +25,7 @@ Console.Write(s);
 Will cause a warning because String cannot take on a value of null. Instead the code
 <p>
 <code>
-String? s = null; <br>
+String? s = null; </br>
 Console.Write(s);
 </code>
 </p>
@@ -35,7 +35,7 @@ Moreover, this code would also throw a warning because of Console.
 ### 2. New Lightweight Classes: Records
 My favorite, records help to create POCO type objects and also solve a key problem around comparing equality between objects. For example: 
 
-8Creating a record type for a bank account might look like*
+*Creating a record type for a bank account might look like*
 
 <p>
 <code>
