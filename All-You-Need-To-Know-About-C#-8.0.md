@@ -17,25 +17,39 @@ With C# 8, there will be a project level setting to enable validation of nullabl
 
 <p>
 <code>
-String s = null;
+String s = null; <br>
 Console.Write(s);
 </code>
 </p>
 
 Will cause a warning because String cannot take on a value of null. Instead the code
-String? s = null;
+<p>
+<code>
+String? s = null; <br>
 Console.Write(s);
-Moreover, this code would also throw a warning because of Console. 
-#2 New Lightweight Classes: Records
-My favorite, records help to create POCO type objects and also solve a key problem around comparing equality between objects. For example: 
-Creating a record type for a bank account might look like
-class BankAccount(Guid Id, string Name, decimal Balance)
- I personally find it a nice shorthand way to create simple classes. 
+</code>
+</p>
 
-#3 Default Interface Implementations
+Moreover, this code would also throw a warning because of Console. 
+
+### 2. New Lightweight Classes: Records
+My favorite, records help to create POCO type objects and also solve a key problem around comparing equality between objects. For example: 
+
+8Creating a record type for a bank account might look like*
+
+<p>
+<code>
+class BankAccount(Guid Id, string Name, decimal Balance)
+</code>
+</p>
+
+I personally find it a nice shorthand way to create simple classes. 
+
+### 3. Default Interface Implementations
 Being a developer, versioning interface can be a bit annoying because it requires that new method on the interface to be implemented on all the objects which implement the interface. Default interface implementations allow specifying an implementation in the interface so long as it is implemented as a function of existing methods on the interface. 
 
-Other new C# 8 features include: 
-•	Improved Extension Support- Ability to use more than just extension methods
-•	Async Streams- Capable enough to have enumerators that support async operations. Including new IAsyncEnumerable<T> and IAsyncEnumerator<T> interfaces.
-•	Async Disposable- IAsyncDisposable would allow objects to have an async Dispose method.
+*Other new C# 8 features include:*
+
+* Improved Extension Support- Ability to use more than just extension methods
+* Async Streams- Capable enough to have enumerators that support async operations. Including new IAsyncEnumerable<T> and IAsyncEnumerator<T> interfaces.
+* Async Disposable- IAsyncDisposable would allow objects to have an async Dispose method.
