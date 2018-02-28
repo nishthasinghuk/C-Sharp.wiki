@@ -25,7 +25,7 @@ Console.Write(s);
 Will cause a warning because String cannot take on a value of null. Instead the code
 <p>
 <code>
-String? s = null; </ br></ br>
+String? s = null; <br /><br />
 Console.Write(s);
 </code>
 </p>
