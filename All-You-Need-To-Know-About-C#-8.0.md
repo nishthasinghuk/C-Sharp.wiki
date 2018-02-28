@@ -4,7 +4,7 @@ Being a C# developer, here are a few things that one must know before building a
 
 * Data Structure & algorithms- These are alphabets of programming. Of course, you can skip this but it is very import ant for you as a programmer to get exposed to data structures and algorithms for long-term success.  
 
-* Databases- SQL Server is the most commonly used Relational Database Management System (DBMS) amongst C# development companies across the globe. So make sure that you are pretty familiar with the basics that include how to create tables, views and stored procedures in SQL Server. 
+* Databases- SQL Server is the most commonly used Relational Database Management System (DBMS) amongst [C# development companies across the globe](https://www.tatvasoft.co.uk/technology/c-sharp-Development.php). So make sure that you are pretty familiar with the basics that include how to create tables, views and stored procedures in SQL Server. 
 
 * O/RMs (Entity Framework) - While using a relational database, we often end up using Object/Relational Mapper (O/RM) to save or load objects in a database. Right from Entity Framework, nHibernate, Dapper, PetaPoco, etc, you will come across several O/RMs but entity is the most commonly used among all. 
 
@@ -17,7 +17,7 @@ With C# 8, there will be a project level setting to enable validation of nullabl
 
 <p>
 <code>
-String s = null; <br>
+String s = null; <br><br>
 Console.Write(s);
 </code>
 </p>
@@ -25,7 +25,7 @@ Console.Write(s);
 Will cause a warning because String cannot take on a value of null. Instead the code
 <p>
 <code>
-String? s = null; </br>
+String? s = null; </ br></ br>
 Console.Write(s);
 </code>
 </p>
